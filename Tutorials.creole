@@ -4,3 +4,4 @@ A collection of Youtube resources:
 * Arma Reforger | Spawning AI via Script - Tutorial and Overview : https://www.youtube.com/watch?v=AaEkrhn-KCg
 * How to Make Missions in Arma Reforger Complete Tutorial : https://www.youtube.com/watch?v=WNL_oFhlmLU&t=0s
 * Peer Tool example : https://www.youtube.com/watch?v=YSPg4MAhDfc
+** https://discord.com/channels/105462288051380224/1124747461219590175/1124852708088762518
