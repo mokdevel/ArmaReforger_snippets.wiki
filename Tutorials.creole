@@ -1,3 +1,4 @@
+* Workshop online : https://reforger.armaplatform.com/workshop
 * Dev hub : https://reforger.armaplatform.com/dev-hub
 * ScriptAPI : https://community.bistudio.com/wiki/Category:Arma_Reforger/Modding/Guidelines/Scripting
 
