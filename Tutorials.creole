@@ -1,4 +1,5 @@
 * Dev hub : https://reforger.armaplatform.com/dev-hub
+* ScriptAPI : https://community.bistudio.com/wiki/Category:Arma_Reforger/Modding/Guidelines/Scripting
 
 A collection of Youtube resources:
 * Arma Reforger | Spawning AI via Script - Tutorial and Overview : https://www.youtube.com/watch?v=AaEkrhn-KCg
