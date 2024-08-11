@@ -1,3 +1,4 @@
+== Settings
 {{{
 When enabled, handovers admin menu to the logged in admin. Bypasses other mission header settings:
 	"m_bUseSetupMenu": 1
@@ -42,8 +43,75 @@ Civilian Presence:
 	"m_iCivilianPresence": "0 10 1"
 }}}
 
-Example server conf
+== Example server conf
 
 {{{
-
+{
+    "bindAddress": "192.168.1.40",
+    "bindPort": 2001,
+    "publicAddress": "xxx.xxx.xxx.xxx",
+    "publicPort": 2001,
+    "game": {
+        "name": "Darc - Escapists - Arland",
+        "password": "passu",
+        "scenarioId": "{B76E6CFDF056031F}Missions/Escapists_Arland.conf",
+		"maxPlayers": 10,
+        "password": "password",
+		"passwordAdmin": "adminpassword",
+        "visible": true,
+        "supportedPlatforms": [
+            "PLATFORM_PC",
+            "PLATFORM_XBL"
+        ],
+        "gameProperties": {
+            "serverMaxViewDistance": 5000,
+            "battlEye": false,
+            "fastValidation": true,
+            "serverMaxViewDistance": 2500,
+            "serverMinGrassDistance": 50,
+            "networkViewDistance": 1000,
+            "disableThirdPerson": true,
+			"missionHeader": {
+				"m_sOccupyingFaction": "USSR",
+				"m_fTimeAcceleration": 8,
+				"m_fPatrolSpawnChance": 0.7,
+				"m_bUseSetupMenu": 0 
+			}
+        },
+        "mods": [
+        	{
+			"modId": "60FD2467B664E0F8",
+			"name": "ESCAPISTS - DEV"
+			},
+			{
+			"modId": "60C4CE4888FF4621",
+			"name": "ACE CORE"
+			},
+			{
+			"modId": "606C369BAC3F6CC3",
+			"name": "ACE FINGER"
+			},
+			{
+			"modId": "611CB1D409001EB0",
+			"name": "ACE MAGAZINE REPACK"
+			},
+			{
+			"modId": "597C0CF3A7AA8A99",
+			"name": "BETTERSOUNDS 3.6"
+			},
+			{
+			"modId": "59651354B2904BA6",
+			"name": "BETTERHITSEFFECTS 3.0 ALPHA"
+			},
+			{
+			"modId": "59673B6FBB95459F",
+			"name": "BETTERTRACERS 2.0"
+			},
+			{
+			"modId": "59674C21AA886D57",
+			"name": "BETTERMUZZLEFLASHES 2.0"
+			}			
+        ]
+    }
+}
 }}}
