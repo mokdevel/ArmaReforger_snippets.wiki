@@ -1,0 +1,49 @@
+{{{
+When enabled, handovers admin menu to the logged in admin. Bypasses other mission header settings:
+	"m_bUseSetupMenu": 1
+	
+Occupying faction key. Players will belong to opposite faction. Supported values: US, USSR, RANDOM:
+	"m_sOccupyingFaction": "US" / "USSR" / "RANDOM"
+	
+"m_eAiSkill": 
+	enum EAISkill
+	{
+		NONE,
+		ROOKIE    = 20,
+		REGULAR    = 50,
+		VETERAN    = 70,
+		EXPERT     = 80,
+		CYLON      = 100
+	}
+Player character survivability:
+	"m_eHealthType": 
+	enum ESCT_EHealthType
+	{
+		Default = 0,
+		SlightlyIncreased = 2,
+		ModeratelyIncreased = 4
+	}
+General time acceleration:
+	"m_fTimeAcceleration": "0.1 12.0 1.0"
+
+Starting weather. Supported values: Clear, Cloudy, Overcast, Rainy.
+	"m_sStartingWeather": "value"
+
+Starting time of day (hours):
+    "m_iStartHours": "0 23 1"
+
+How many locations will be disabled in the particular run:
+	"m_fDisabledLocationsRatio": "0.1 1 0.05"
+
+Patrol spawn chance:
+	"m_fPatrolSpawnChance": "0.1 1 0.05"
+    
+Civilian Presence: 
+	"m_iCivilianPresence": "0 10 1"
+}}}
+
+Example server conf
+
+{{{
+
+}}}
