@@ -4,9 +4,11 @@ When enabled, handovers admin menu to the logged in admin. Bypasses other missio
 	"m_bUseSetupMenu": 1
 	
 Occupying faction key. Players will belong to opposite faction. Supported values: US, USSR, RANDOM:
-	"m_sOccupyingFaction": "US" / "USSR" / "RANDOM"
-	
-"m_eAiSkill": 
+	"m_sOccupyingFaction": "US"
+
+Enemy AI skill. Cylon and None values are not supported.	
+	"m_eAiSkill": "REGULAR"
+	"m_eAiSkill": 50
 	enum EAISkill
 	{
 		NONE,
@@ -16,14 +18,17 @@ Occupying faction key. Players will belong to opposite faction. Supported values
 		EXPERT     = 80,
 		CYLON      = 100
 	}
+
 Player character survivability:
-	"m_eHealthType": 
+	"m_eHealthType": "SlightlyIncreased"
+	"m_eHealthType": 2
 	enum ESCT_EHealthType
 	{
 		Default = 0,
 		SlightlyIncreased = 2,
 		ModeratelyIncreased = 4
 	}
+
 General time acceleration:
 	"m_fTimeAcceleration": "0.1 12.0 1.0"
 
