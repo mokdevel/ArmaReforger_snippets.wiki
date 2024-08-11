@@ -5,7 +5,6 @@ When enabled, handovers admin menu to the logged in admin. Bypasses other missio
 	
 Occupying faction key. Players will belong to opposite faction. Supported values: US, USSR, RANDOM, 
 	UK, NATO - needs ESCAPISTS BRITISH FORCES Mod
-
 	"m_sOccupyingFaction": "US"
 
 Enemy AI skill. Cylon and None values are not supported.	
