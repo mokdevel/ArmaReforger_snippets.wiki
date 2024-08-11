@@ -4,7 +4,7 @@ When enabled, handovers admin menu to the logged in admin. Bypasses other missio
 	"m_bUseSetupMenu": 1
 	
 Occupying faction key. Players will belong to opposite faction. Supported values: US, USSR, RANDOM, 
-	UK, NATO - needs ESCAPISTS - [[https://reforger.armaplatform.com/workshop/61C8E7B6BAA311F2-Escapists-BritishForces|BRITISH FORCES Mod]]
+	UK, NATO - needs ESCAPISTS BRITISH FORCES Mod
 
 	"m_sOccupyingFaction": "US"
 
