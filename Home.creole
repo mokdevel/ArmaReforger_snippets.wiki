@@ -1,8 +1,2 @@
-== Testing 
-=== Testing
-
-Something
-{{{
-Windowed=1;
-WindowedMode=1;
-}}}
+== Home 
+Random pieces of Arma Reforger stuff and code. I use this as a personal notebook on various things.....
