@@ -33,14 +33,26 @@ Player character survivability:
 		ModeratelyIncreased = 4
 	}
 
-General time acceleration:
+Random starting time. When enabled, randomizes start time. Bypasses m_iStartHours if enabled.
+    "m_bRandomStartingTime": 0
+
+Starting time of day (hours):
+    "m_iStartHours": "0 23 1"
+
+General time acceleration. (I guess it's "day night 1.0")
 	"m_fTimeAcceleration": "0.1 12.0 1.0"
 
 Starting weather. Supported values: Clear, Cloudy, Overcast, Rainy.
 	"m_sStartingWeather": "value"
 
-Starting time of day (hours):
-    "m_iStartHours": "0 23 1"
+Start type. Supported values: Hideout, Prison, Random.
+    "m_eStartType": 0
+    enum ESCT_EStartType 
+    {
+        Random = 0,
+        Hideout = 2,
+        Prison = 4,
+    }    
 
 How many locations will be disabled in the particular run:
 	"m_fDisabledLocationsRatio": "0.1 1 0.05"
