@@ -2,11 +2,13 @@
 Random pieces of Arma Reforger stuff and code. I use this as a personal notebook on various things.....
 == Setup your first world
 This is really the minimum to be able to do some development:
-- Create a folder 'worlds' in to your mod in WB
-- Open world editor
-- File->Load world->Eden.ent
-- File->New world->Sub scene->Give it a name
+* Create a folder 'worlds' in to your mod in WB
+* Open world editor
+* File->Load world->Eden.ent
+* File->New world->Sub scene->Give it a name
+
 Find prefabs and drop them in to your world
-- FactionManager_USxUSSR1
-- GameMode_Plain1
+* FactionManager_USxUSSR
+* GameMode_Plain
+
 Save
