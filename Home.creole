@@ -12,3 +12,18 @@ Find prefabs and drop them in to your world
 * GameMode_Plain
 
 Save
+== Modify a prefab
+* Select a prefab
+* Duplicate to your project
+* Create a script MyEntity.c
+
+{{{
+class MyEntityClass : GenericEntityClass{}
+class MyEntity : GenericEntity
+{
+<code>
+}
+}}}
+* Save and compile
+* Open your prefab
+* Right click on the current EntityName and select {{{MyEntity}}}
