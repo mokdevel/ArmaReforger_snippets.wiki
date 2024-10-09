@@ -1,4 +1,3 @@
-== Words 
 Random pieces of Arma Reforger stuff and code. I use this as a personal notebook on various things.....
 == Setup your first world
 This is really the minimum to be able to do some development:
