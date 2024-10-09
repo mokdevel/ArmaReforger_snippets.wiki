@@ -12,7 +12,7 @@ Find prefabs and drop them in to your world
 * GameMode_Plain
 
 Save
-== Modify a prefab
+== Create your own entity from a prefab
 * Select a prefab
 * Duplicate to your project
 * Create a script MyEntity.c
