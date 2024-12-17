@@ -9,6 +9,7 @@ This is really the minimum to be able to do some development:
 Find prefabs and drop them in to your world
 * FactionManager_USxUSSR
 * GameMode_Plain
+
 Additionally add these. Especially if using PeerTool.
 * LoadoutManager_USxUSSR
 * SpawnPoint_US.et
