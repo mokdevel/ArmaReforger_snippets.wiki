@@ -14,6 +14,7 @@ Additionally add these. Especially if using PeerTool.
 * LoadoutManager_USxUSSR
 * SpawnPoint_US.et
 * SpawnPoint_USSR.et
+* SCR_AIWorld.et (if you're using AI)
 
 Save
 == Create your own entity from a prefab
