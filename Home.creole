@@ -10,11 +10,12 @@ Find prefabs and drop them in to your world
 * FactionManager_USxUSSR
 * GameMode_Plain
 
-Additionally add these. Especially if using PeerTool.
+Additionally add these. Especially if using PeerTool and AI.
 * LoadoutManager_USxUSSR
 * SpawnPoint_US.et
 * SpawnPoint_USSR.et
-* SCR_AIWorld.et (if you're using AI)
+* SCR_AIWorld.et
+* PerceptionManager.et
 
 Save
 == Create your own entity from a prefab
