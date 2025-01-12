@@ -17,8 +17,9 @@ Additionally add these. Especially if using PeerTool
 
 For AI to function properly
 * PerceptionManager.et
-* SCR_AIWorld.et
-** Here you need to add the proper navmeshes
+* SCR_AIWorld.et - Here you need to add the proper navmeshes. Click on the AIWorld entity in the Object Properties you'll see three NavmeshWorldComponents for the world (examples for Arland).
+** In Navmesh Project Soldier, press set class on Navmesh Files Config and select GM_Arland.nmm (ArmaReforger\worlds\GameMaster\Navmeshes\*)
+** In Navmesh Project LowRes, press set class on Navmesh Files Config and select LowResArland.nmm (ArmaReforger\worlds\MP\Navmeshes\*)
 
 Save
 == Create your own entity from a prefab
