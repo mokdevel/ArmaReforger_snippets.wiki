@@ -10,6 +10,8 @@ Find prefabs and drop them in to your world
 * FactionManager_USxUSSR
 * GameMode_Plain
 
+Save
+
 Additionally add these. Especially if using PeerTool
 * LoadoutManager_USxUSSR
 * SpawnPoint_US.et
@@ -21,7 +23,8 @@ For AI to function properly
 ** In Navmesh Project Soldier, press set class on Navmesh Files Config and select GM_Arland.nmm (ArmaReforger\worlds\GameMaster\Navmeshes\*)
 ** In Navmesh Project LowRes, press set class on Navmesh Files Config and select LowResArland.nmm (ArmaReforger\worlds\MP\Navmeshes\*)
 
-Save
+{{https://github.com/mokdevel/ArmaReforger_snippets/blob/main/wiki_images/wiki_navmesh.png|Navmesh}}
+
 == Create your own entity from a prefab
 * Select a prefab
 * Duplicate to your project
