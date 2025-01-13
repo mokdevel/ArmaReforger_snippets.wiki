@@ -1,0 +1,4 @@
+== Dedicated server
+
+{{{start "AR Server" "ArmaReforgerServer.exe" -logsDir=logdir -config="SomeConf.json" -maxFPS 60}}}
+* logdir will be in {{{C:\Users\...\Documents\My Games\ArmaReforger\logs\logdir}}}
