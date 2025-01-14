@@ -2,7 +2,8 @@
 This is really the minimum to be able to do some development:
 * Create a folder 'worlds' in to your mod in WB
 * Open world editor
-* File->Load world->Eden.ent
+* File->Load world->Arland.ent
+** You can choose any world, but for development the smaller, the faster it is to test code. [[https://reforger.armaplatform.com/workshop/622CD3A9533E4430-ar_flatgrass|Flatgrass]] is the simplest one.
 * File->New world->Sub scene->Give it a name
 
 Find prefabs and drop them in to your world
