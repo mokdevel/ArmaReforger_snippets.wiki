@@ -38,7 +38,9 @@ class MyEntity : GenericEntity
 }}}
 * Save and compile
 * Open your prefab
-* Right click on the current EntityName and select {{{MyEntity}}}
+** Double click to open
+** Edit prefab to go to world editor
+** Right click on the current classname (red cube) and select your new class
 
 == Peer Tool
 * Peer Tool example : https://www.youtube.com/watch?v=YSPg4MAhDfc
