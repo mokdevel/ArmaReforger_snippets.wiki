@@ -38,9 +38,8 @@ class MyEntity : GenericEntity
 }}}
 * Save and compile
 * Open your prefab
-** Double click to open
-** Edit prefab to go to world editor
-** Right click on the current classname (red cube) and select your new class
+** Right click on prefab -> edit prefab. This will open the prefab in World Editor
+** On the right you will find Object Properties. Right click on the current classname (red cube) and select your new class {{{MyEntity}}}.
 
 == Peer Tool
 * Peer Tool example : https://www.youtube.com/watch?v=YSPg4MAhDfc
