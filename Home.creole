@@ -1,1 +1,6 @@
 Random pieces of Arma Reforger stuff and code. I use this as a personal notebook on various things.....
+
+= Development environment
+== Symlink addons
+cd C:\Users\username\Documents\My Games\ArmaReforgerWorkbench\
+symlink /J addons "C:\Users\username\Documents\My Games\ArmaReforger\addons"
