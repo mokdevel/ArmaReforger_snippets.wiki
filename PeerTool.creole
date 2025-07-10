@@ -10,4 +10,4 @@
 ** Create an {{{addons}}} directory under your PeerPlugin1 folder
 ** See: https://github.com/mokdevel/ArmaReforger_snippets/wiki#symlink-addons
 * https://discord.com/channels/105462288051380224/1124747461219590175/1124852708088762518 
-* You can view the console.log by pressing ``shift+§``.
+* You can view the console.log by pressing {{{shift+§}}}.
